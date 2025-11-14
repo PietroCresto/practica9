@@ -1,0 +1,3 @@
+/home/usuario/practicas/practica9/scalar_products/build/CMakeFiles/scalar_products.dir
+/home/usuario/practicas/practica9/scalar_products/build/CMakeFiles/edit_cache.dir
+/home/usuario/practicas/practica9/scalar_products/build/CMakeFiles/rebuild_cache.dir

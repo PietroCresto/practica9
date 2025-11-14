@@ -1,0 +1,3 @@
+/home/usuario/practicas/practica9/hypothenuse/build/CMakeFiles/hypothenuse.dir
+/home/usuario/practicas/practica9/hypothenuse/build/CMakeFiles/edit_cache.dir
+/home/usuario/practicas/practica9/hypothenuse/build/CMakeFiles/rebuild_cache.dir

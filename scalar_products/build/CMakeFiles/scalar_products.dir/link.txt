@@ -1,0 +1,1 @@
+/usr/bin/c++ -rdynamic CMakeFiles/scalar_products.dir/src/scalar_products.cc.o -o scalar_products 
